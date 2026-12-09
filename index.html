@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simplewire V07 Jig Updater</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root { font: 16px system-ui, sans-serif; color: #172433; background: #f3f6f8; }
+    body { margin: 0; padding: 8vh 1rem 2rem; }
+    main { background: white; max-width: 29rem; margin: auto; padding: 2rem; border: 1px solid #d5dfe6; border-radius: .75rem; }
+    h1 { margin: 0 0 .75rem; font-size: 1.65rem; }
+    p { line-height: 1.5; }
+    label { display: block; font-weight: 600; margin-bottom: .35rem; }
+    input, button { box-sizing: border-box; width: 100%; padding: .65rem; border-radius: .35rem; font: inherit; }
+    input { border: 1px solid #738594; }
+    button { margin-top: .75rem; color: white; background: #075f54; border: 1px solid transparent; cursor: pointer; font-weight: 600; }
+    button:disabled { opacity: .6; cursor: wait; }
+    #result { color: #8b241c; }
+    a { color: #075f54; }
+  </style>
+  <script defer src="./unlock.js"></script>
+</head>
+<body>
+  <main>
+    <h1>V07 programming jig updater</h1>
+    <p>Use desktop Chrome or Edge. Enter the password from your V07 update guide to open the P015L updater.</p>
+    <form id="unlock">
+      <label for="password">Password</label>
+      <input id="password" type="password" autocomplete="current-password" maxlength="128" required>
+      <button type="submit">Open updater</button>
+    </form>
+    <p id="result" role="status" hidden></p>
+  </main>
+</body>
+</html>
