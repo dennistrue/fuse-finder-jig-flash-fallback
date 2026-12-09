@@ -23,7 +23,7 @@ form.addEventListener('submit', async event => {
   try {
     let payload;
     try {
-      const response = await fetch('./updater.enc.json');
+      const response = await fetch('./updater.enc.json?v=begin1', { cache: 'no-cache' });
       if (!response.ok) throw new Error('Download failed');
       payload = await response.json();
     } catch {
